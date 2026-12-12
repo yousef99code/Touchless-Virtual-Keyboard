@@ -1,0 +1,53 @@
+# ==========================================
+# Virtual Environments (مهم جداً عدم رفعها)
+# ==========================================
+my_venv/
+venv/
+.venv/
+env/
+ENV/
+
+# ==========================================
+# Python Cache & Compiled Files
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# ==========================================
+# Jupyter Notebook Checkpoints
+# ==========================================
+.ipynb_checkpoints/
+
+# ==========================================
+# Streamlit Secrets & Environment Variables
+# ==========================================
+.env
+.env.local
+.streamlit/secrets.toml
+
+# ==========================================
+# IDE & Editor Files
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==========================================
+# Operating System Files
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# Logs & Temporary Output Files
+# ==========================================
+*.log
+airtype_output.txt
