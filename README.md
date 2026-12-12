@@ -8,7 +8,7 @@ Developed as Final Project #6 (**Virtual On-Screen Keyboard Typing**) for the **
 
 ## Live Demo
 
-- **Streamlit Community Cloud:** *(Add your deployed Streamlit URL here after deployment)*
+- **Streamlit Community Cloud:** *(https://touchless-virtual-keyboard-fbtyw3vyx7pt52mqkwacqt.streamlit.app/)*
 
 ---
 
